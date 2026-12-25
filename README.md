@@ -22,12 +22,14 @@ mc-shader-studio/
 │   ├── zombie_100k_manhunt_16x9.mp4
 │   └── chicken_chase_shader_16x9.mp4
 ├── media/                                     # Posters, 9-panel storyboard, 3 vertical covers, V2 frame check
-├── docs/                                      # Complete .md production docs & storyboards
+├── docs/                                      # Complete .md production docs, How-To guides & storyboards
+│   ├── CHICKEN_CHASE_16X9_HOWTO.md            # Step-by-step 16:9 Chicken Chase Sildur v2 workflow & prompt
+│   ├── CHICKEN_CHASE_1225_STORYBOARD.md
 │   ├── TNT_3SEC_PRODUCTION.md
 │   ├── ZOMBIE_100K_MANHUNT_SPEC.md
-│   ├── CHICKEN_CHASE_1225_STORYBOARD.md
 │   └── SILDURS_SHADER_AND_CHARACTER_KIT.md
 └── skills/                                    # Reusable AI Agent SKILL.md pack
+    ├── minecraft-horizontal-16x9/SKILL.md     # Dedicated 16:9 Chicken Chase Sildur v2 skill
     ├── minecraft-shader-studio/SKILL.md       # Consolidated master production skill
     ├── minecraft-stickman/SKILL.md
     ├── minecraft-stickman-cover/SKILL.md
